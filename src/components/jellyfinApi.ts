@@ -73,7 +73,7 @@ export abstract class JellyfinApi {
                 );
             } else {
                 console.error(
-                    'Server address or access token not provided - could not create instance of Jellyfin API'
+                    'Server address or access token not provided - could not create instance of the server API'
                 );
             }
         }
